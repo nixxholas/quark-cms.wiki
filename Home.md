@@ -3,7 +3,7 @@ Welcome to the quark-cms wiki!
 ## Setting up Quark
 
 Create your appsettings.json in the root of the Delta.WebApp project.
-`
+```
 {
   "Logging": {
     "LogLevel": {
@@ -18,7 +18,7 @@ Create your appsettings.json in the root of the Delta.WebApp project.
     "Trinity:World": ""
   }
 }
-`
+```
 
 ## Developer Useful Tips
 ### Scaffolding from a Core
